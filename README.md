@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MNIST Handwritten Digit Classifier 🚀
 
 This project compares different **optimizers (SGD, Adam, AdaGrad)**, **regularization techniques (L2, dropout, early stopping)**, and **initialization methods (Xavier, He)** on the MNIST dataset.
@@ -12,3 +13,7 @@ This project compares different **optimizers (SGD, Adam, AdaGrad)**, **regulariz
 ```bash
 pip install -r requirements.txt
 python src/mnist_model.py
+=======
+# MNIST-Classifier-Optimizers
+Build a simple MNIST Handwritten Digit Classifier and compare:  Different optimizers (SGD, Mini-Batch GD, AdaGrad, Adam).  Regularization techniques (L2, dropout, early stopping).  Initialization methods (Xavier vs He).
+>>>>>>> 716b103c0d7a5a47cc77662beccf37bc952f6eb9
